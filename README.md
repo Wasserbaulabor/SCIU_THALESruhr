@@ -7,14 +7,14 @@
 <td width="60%" valign="top">
 
 <!-- LATEST_EVENTS_START -->
-### ☀️ Wetterausblick (48h)
-**Kein nennenswerter Regen vorhergesagt.**
+### 🔹 Wetterausblick (48h)
+**Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 30.11. 06:00 bis 02.12. 05:00)*
+*(Zeitraum: 30.11. 12:00 bis 02.12. 11:00)*
 
-- Temperatur: **2.9°C** (Min: 2.6°C | Max: 7.8°C)
-- Summe: **0.6 mm** | Max: **0.5 mm/h**
-- Max. 6h: **0.6 mm**
+- Temperatur: **6.2°C** (Min: 2°C | Max: 6.6°C)
+- Summe: **0.8 mm** | Max: **0.8 mm/h**
+- Max. 6h: **0.8 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -25,8 +25,23 @@
 ✅ Alle Sensoren senden planmäßig Daten (letzte 24h).
 
 
-## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-11-30 05:02:31 CET*
+## 🔔 Aktuelle Ereignisse (Letzte 24-30h)
+*Stand: 2026-11-30 11:01:13 CET*
+
+Es wurden **2** neue potenzielle Ereignisse erkannt.
+
+|station                 |start_time          | peak_level_cm| duration_min|event_type                                      |
+|:-----------------------|:-------------------|-------------:|------------:|:-----------------------------------------------|
+|An_der_Kost             |2026-11-29 16:29:30 |          0.57|          195|Leichter Regen / Unterhalb DWD-Schwelle         |
+|Wasserstraße_Springorum |2026-11-29 14:00:00 |            NA|          360|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
+
+### 📈 Aktuelle Plots der betroffenen Stationen
+#### Station: An_der_Kost
+![Plot An_der_Kost](data/output/plots/An_der_Kost_merged_export_cleaned.png)
+
+#### Station: Wasserstraße_Springorum
+![Plot Wasserstraße_Springorum](data/output/plots/Wasserstraße_Springorum_merged_export_cleaned.png)
+
 
 ---
 
