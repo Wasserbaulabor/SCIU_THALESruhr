@@ -10,9 +10,9 @@
 ### ☀️ Wetterausblick (48h)
 **Kein nennenswerter Regen vorhergesagt.**
 
-*(Zeitraum: 03.12. 21:00 bis 05.12. 20:00)*
+*(Zeitraum: 04.12. 14:00 bis 06.12. 13:00)*
 
-- Temperatur: **6.8°C** (Min: 2.2°C | Max: 7.8°C)
+- Temperatur: **7.7°C** (Min: -0.4°C | Max: 7.8°C)
 - Summe: **0 mm** | Max: **0 mm/h**
 - Max. 6h: **0 mm**
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-03 20:23:34 CET*
+*Stand: 2026-12-04 13:55:02 CET*
 
 ---
 
