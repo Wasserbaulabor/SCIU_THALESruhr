@@ -47,52 +47,34 @@
 
 ---
 
-This repository manages the automated collection, processing, and analysis of sensor data from the Nivus DataKiosk for the SCIU project.
+Dieses Repository erfasst und bewertet automatisch die Messdaten des Sensornetzes von **THALESruhr Transferprojekt 1** (Hochschule Bochum, Lehrgebiet Wasserbau und Hydromechanik). Radar-Füllstandssensoren an Tiefpunkten im Straßenraum von Bochum und Hattingen messen den Abstand zur Fahrbahn. Die Pipeline holt die Messwerte aus dem NIVUS DataKiosk, bereinigt sie, erkennt Überflutungsereignisse, gleicht sie mit Radarniederschlag des DWD (RADOLAN) ab und veröffentlicht die Ergebnisse auf dem Dashboard.
 
-## 🛠 Project Structure
+📘 **Wie alles funktioniert (Ablauf, Algorithmen, Schwellenwerte, Dateien): [DOKUMENTATION.md](DOKUMENTATION.md)**
 
-- **`.github/workflows/`**: GitHub Actions for daily automated data processing.
-- **`data/`**:
-    - `raw/`: Raw CSV data fetched directly from the Nivus API.
-    - `processed/`: Processed data where levels are calculated and filtered.
-    - `output/`: Final results like plots, maps, and summaries.
-    - `metadata/`: Sensor coordinates and station configurations.
-- **`scripts/`**:
-    - `api/`: Scripts for fetching data from Nivus and RADOLAN.
-    - `analysis/`: Data cleaning, level calculation, and event detection.
-    - `visualization/`: Generation of plots and maps.
-    - `automation/`: Tools for README updates and local automation.
+## Aufbau
 
-## 🤖 Automated Pipeline (GitHub Actions)
+| Ordner | Inhalt |
+| --- | --- |
+| `.github/workflows/` | Automatische Abläufe in GitHub Actions |
+| `scripts/api/` | Datenabruf: NIVUS DataKiosk, DWD RADOLAN, Open-Meteo |
+| `scripts/analysis/` | Bereinigung, Ereigniserkennung, Abgleich mit Niederschlag, Risiko, Sensorstatus |
+| `scripts/visualization/` | Grafiken, interaktive Karte, Zeitreihen |
+| `scripts/automation/` | README-Aktualisierung, Tagesbericht, lokale Hilfsskripte |
+| `scripts/utils/` | Gemeinsame Funktionen (Nahecho-Erkennung) |
+| `data/metadata/` | Stationsliste mit Koordinaten, dauerhaftes Ereignisarchiv |
+| `data/raw/` | Rohdaten je Station |
+| `data/processed/` | Bereinigte Daten, Zwischenergebnisse, Berichte |
+| `data/output/` | Grafiken, Karte, Ereignisliste (Excel), Laborgrafiken |
+| `docs/` | Dashboard (GitHub Pages) |
 
-The data is automatically processed every day at **08:00 UTC**. The workflow:
-1. **Fetch**: Downloads new data points for all monitored stations.
-2. **Clean**: Filters noise and calculates "level" from distance readings.
-3. **Plot**: Updates visual charts with the latest data.
-4. **Detect**: Scans for new events above the defined threshold.
-5. **Sync**: Commits all updates back to the repository.
+## Automatischer Betrieb
 
-### Setup (Secrets)
-To enable the automated fetch, ensure the `NIVUS_API_KEY` is set as a repository secret in GitHub.
+Der Workflow „Fetch Nivus Sensor Data“ läuft alle 6 Stunden (00, 06, 12, 18 Uhr UTC). Neue Sensordaten werden einmal täglich (06-Uhr-Lauf) und zusätzlich bei Regenvorhersage abgerufen. Ereigniserkennung, Risikoabschätzung, README und Dashboard werden bei jedem Lauf aktualisiert. Nach jedem erfolgreichen Lauf wird ein Statusbericht per E-Mail verschickt, bei vorhergesagtem Starkregen zusätzlich eine Warnung.
 
-## 💻 Local Usage & Automation
+Benötigte Repository-Secrets: `NIVUS_API_KEY`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `NOTIFICATION_EMAIL`.
 
-### Running the Full Pipeline
-You can trigger the entire fetch-and-analyze process manually on Windows:
-```powershell
-.\scripts\automation\automate_fetch.ps1
-```
+Der obere Teil dieser README (Wetterausblick, Sensorstatus, neue Ereignisse) wird automatisch erzeugt und nicht von Hand bearbeitet.
 
-### Automated Local Sync
-To keep your local computer in sync with GitHub changes automatically (e.g., hourly), use the `sync_git.ps1` script with the **Windows Task Scheduler**.
+## Projekt
 
-1. Create a task in Task Scheduler.
-2. Trigger: Daily, repeating every 1 hour.
-3. Action: Start a program `powershell.exe`.
-4. Arguments: `-ExecutionPolicy Bypass -File "C:\Path\To\Repo\scripts\sync_git.ps1"`
-
-## 📊 Data Details
-
-- **Levels**: Calculated as `Distance_to_Sensor - Reading`.
-- **Filtering**: Automatic removal of spikes and non-water-related noise.
-- **Event Detection**: Logged in `detected_events.csv` when levels exceed the specified threshold.
+THALESruhr Transferprojekt 1 „Resilienz gegen Wasser-Extremereignisse“, gefördert durch das BMFTR im Rahmen der Bund-Länder-Initiative „Innovative Hochschule“. Hochschule Bochum, Lehrgebiet Wasserbau und Hydromechanik (Prof. Dr.-Ing. Christoph Mudersbach).

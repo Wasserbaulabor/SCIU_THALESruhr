@@ -56,3 +56,6 @@ data/processed/tmp_radolan/
 !data/output/event_plots/
 !data/output/event_plots/*.html
 data/output/event_plots/*_files/
+
+# Kartenkachel-Cache von rosm (generate_static_map.R)
+rosm.cache/

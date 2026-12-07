@@ -8,6 +8,8 @@ library(tidyr)
 # Configuration
 api_key <- Sys.getenv("NIVUS_API_KEY")
 if (api_key == "") {
+    # TODO Übergabe: Diesen Ersatzschlüssel löschen, sobald ein neuer Schlüssel als Secret NIVUS_API_KEY hinterlegt
+    # und der alte im DataKiosk gesperrt ist (siehe DOKUMENTATION.md). Stattdessen: stop("NIVUS_API_KEY ist nicht gesetzt.")
     message("Notice: NIVUS_API_KEY environment variable is empty. Using fallback hardcoded key.")
     api_key <- "QU5JS0EuSE9UWkVMQEhTLUJPQ0hVTS5ERTozNmNmMWFkNC1kMzZiLTRlODUtYWI2Ny00MWM4M2I2YTExMGM"
 } else {

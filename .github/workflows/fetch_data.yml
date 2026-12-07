@@ -112,7 +112,7 @@ jobs:
         run: Rscript scripts/analysis/lag_analysis.R
 
       # Retrospektive Analyse nur im täglichen Sync-Fenster (05-09 UTC):
-      # Holt Open-Meteo-Archivdaten für alle historischen Events und aktualisiert
+      # Wertet die gesamte Historie aus (Abgleich mit RADOLAN) und aktualisiert
       # historical_verified_events.csv, all_detected_events.xlsx und events_summary_table.md.
       - name: Retrospective event analysis (daily sync only)
         if: steps.check_rain.outputs.is_daily_sync == 'true'

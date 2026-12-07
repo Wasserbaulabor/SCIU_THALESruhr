@@ -40,9 +40,9 @@ plot_event <- function(data, title, filename) {
   ggsave(filename, plot = p, width = 10, height = 5, bg = "white")
 }
 
-dir_create("output_experiments")
-if(nrow(event1) > 0) plot_event(event1, "Wasserbaulabor 2: Experiment am 21.02.2025", "output_experiments/wasserbaulabor2_21feb.png")
-if(nrow(event2) > 0) plot_event(event2, "Wasserbaulabor 2: Experiment am 23.02.2025", "output_experiments/wasserbaulabor2_23feb.png")
-if(nrow(event3) > 0) plot_event(event3, "Wasserbaulabor 2: Experiment am 26.02.2025", "output_experiments/wasserbaulabor2_26feb.png")
+dir_create("data/output/experiments")
+if(nrow(event1) > 0) plot_event(event1, "Wasserbaulabor 2: Experiment am 21.02.2025", "data/output/experiments/wasserbaulabor2_21feb.png")
+if(nrow(event2) > 0) plot_event(event2, "Wasserbaulabor 2: Experiment am 23.02.2025", "data/output/experiments/wasserbaulabor2_23feb.png")
+if(nrow(event3) > 0) plot_event(event3, "Wasserbaulabor 2: Experiment am 26.02.2025", "data/output/experiments/wasserbaulabor2_26feb.png")
 
-cat("Plots generated successfully in output_experiments directory\n")
+cat("Plots generated successfully in data/output/experiments\n")
