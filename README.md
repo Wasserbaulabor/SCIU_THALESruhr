@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 10.12. 04:00 bis 12.12. 03:00)*
+*(Zeitraum: 11.12. 00:00 bis 12.12. 23:00)*
 
-- Temperatur: **7.7°C** (Min: 3.1°C | Max: 10.4°C)
-- Summe: **27.9 mm** | Max: **3.1 mm/h**
-- Max. 6h: **9.3 mm**
+- Temperatur: **6.5°C** (Min: 2.8°C | Max: 6.5°C)
+- Summe: **6.5 mm** | Max: **1.4 mm/h**
+- Max. 6h: **2.5 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-10 03:22:36 CET*
+*Stand: 2026-12-10 23:01:52 CET*
 
 ---
 
