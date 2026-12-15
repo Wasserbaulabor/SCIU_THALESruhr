@@ -334,3 +334,5 @@
 "Wasserstraße_Springorum","2026/12/09 17:00:00","2026/12/09 18:00:00",NA,NA,60,NA,"Ereignis erkannt (Nahecho, Pegel nicht messbar)",NA,1.25,1.25,NA,NA,TRUE,FALSE
 "Wasserstraße_Springorum","2026/12/09 05:00:00","2026/12/09 07:00:00",NA,NA,120,NA,"Ereignis erkannt (Nahecho, Pegel nicht messbar)",NA,1.22,0.67,NA,NA,TRUE,FALSE
 "Wasserstraße_Springorum","2026/12/11 14:00:00","2026/12/11 16:00:00",NA,NA,120,NA,"Ereignis erkannt (Nahecho, Pegel nicht messbar)",NA,0.54,0.35,NA,NA,TRUE,FALSE
+"Wasserstraße_Springorum","2026/12/14 13:00:00","2026/12/14 14:00:00",NA,NA,60,NA,"Ereignis erkannt (Nahecho, Pegel nicht messbar)",NA,1.16,1.16,NA,NA,TRUE,FALSE
+"Wasserstraße_Springorum","2026/12/13 06:00:00","2026/12/13 10:00:00",NA,NA,240,NA,"Ereignis erkannt (Nahecho, Pegel nicht messbar)",NA,1.44,0.76,NA,NA,TRUE,FALSE
