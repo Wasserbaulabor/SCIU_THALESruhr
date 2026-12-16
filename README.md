@@ -7,14 +7,14 @@
 <td width="60%" valign="top">
 
 <!-- LATEST_EVENTS_START -->
-### 🔹 Wetterausblick (48h)
-**Leichter bis mäßiger Regen vorhergesagt.**
+### ☀️ Wetterausblick (48h)
+**Kein nennenswerter Regen vorhergesagt.**
 
-*(Zeitraum: 16.12. 10:00 bis 18.12. 09:00)*
+*(Zeitraum: 16.12. 22:00 bis 18.12. 21:00)*
 
-- Temperatur: **9.8°C** (Min: 5.8°C | Max: 10.7°C)
-- Summe: **2.2 mm** | Max: **0.9 mm/h**
-- Max. 6h: **2 mm**
+- Temperatur: **7.2°C** (Min: 6.5°C | Max: 11.3°C)
+- Summe: **2.3 mm** | Max: **0.5 mm/h**
+- Max. 6h: **1.8 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-16 09:27:37 CET*
+*Stand: 2026-12-16 21:50:31 CET*
 
 ---
 
