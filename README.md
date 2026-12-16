@@ -7,14 +7,14 @@
 <td width="60%" valign="top">
 
 <!-- LATEST_EVENTS_START -->
-### ☀️ Wetterausblick (48h)
-**Kein nennenswerter Regen vorhergesagt.**
+### 🔹 Wetterausblick (48h)
+**Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 15.12. 15:00 bis 17.12. 14:00)*
+*(Zeitraum: 16.12. 10:00 bis 18.12. 09:00)*
 
-- Temperatur: **11°C** (Min: 6.6°C | Max: 11°C)
-- Summe: **1.5 mm** | Max: **0.3 mm/h**
-- Max. 6h: **1.2 mm**
+- Temperatur: **9.8°C** (Min: 5.8°C | Max: 10.7°C)
+- Summe: **2.2 mm** | Max: **0.9 mm/h**
+- Max. 6h: **2 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -25,19 +25,8 @@
 ✅ Alle Sensoren senden planmäßig Daten (letzte 24h).
 
 
-## 🔔 Aktuelle Ereignisse (Letzte 24-30h)
-*Stand: 2026-12-15 14:45:16 CET*
-
-Es wurden **1** neue potenzielle Ereignisse erkannt.
-
-|station                 |start_time          | peak_level_cm| duration_min|event_type                                      |
-|:-----------------------|:-------------------|-------------:|------------:|:-----------------------------------------------|
-|Wasserstraße_Springorum |2026-12-14 14:00:00 |            NA|           60|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
-
-### 📈 Aktuelle Plots der betroffenen Stationen
-#### Station: Wasserstraße_Springorum
-![Plot Wasserstraße_Springorum](data/output/plots/Wasserstraße_Springorum_merged_export_cleaned.png)
-
+## ✅ Keine neuen Ereignisse in den letzten 24h
+*Stand: 2026-12-16 09:27:37 CET*
 
 ---
 
