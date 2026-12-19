@@ -10,11 +10,11 @@
 ### ☀️ Wetterausblick (48h)
 **Kein nennenswerter Regen vorhergesagt.**
 
-*(Zeitraum: 19.12. 05:00 bis 21.12. 04:00)*
+*(Zeitraum: 19.12. 13:00 bis 21.12. 12:00)*
 
-- Temperatur: **7.1°C** (Min: 5.1°C | Max: 10.2°C)
-- Summe: **1 mm** | Max: **0.3 mm/h**
-- Max. 6h: **1 mm**
+- Temperatur: **7.7°C** (Min: 4.8°C | Max: 10°C)
+- Summe: **1.3 mm** | Max: **0.5 mm/h**
+- Max. 6h: **0.6 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-19 04:49:29 CET*
+*Stand: 2026-12-19 12:30:46 CET*
 
 ---
 
