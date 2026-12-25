@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 25.12. 06:00 bis 27.12. 05:00)*
+*(Zeitraum: 25.12. 15:00 bis 27.12. 14:00)*
 
-- Temperatur: **10.8°C** (Min: 6.3°C | Max: 12.4°C)
-- Summe: **5.1 mm** | Max: **1.4 mm/h**
-- Max. 6h: **3.3 mm**
+- Temperatur: **11.4°C** (Min: 5.6°C | Max: 12°C)
+- Summe: **4.8 mm** | Max: **1.2 mm/h**
+- Max. 6h: **2.6 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,15 +26,14 @@
 
 
 ## 🔔 Aktuelle Ereignisse (Letzte 24-30h)
-*Stand: 2026-12-25 05:36:05 CET*
+*Stand: 2026-12-25 14:04:20 CET*
 
-Es wurden **3** neue potenzielle Ereignisse erkannt.
+Es wurden **2** neue potenzielle Ereignisse erkannt.
 
 |station                 |start_time          | peak_level_cm| duration_min|event_type                                      |
 |:-----------------------|:-------------------|-------------:|------------:|:-----------------------------------------------|
 |Wasserstraße_Springorum |2026-12-24 22:00:00 |            NA|          180|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
 |An_der_Kost             |2026-12-24 21:53:30 |          0.33|          180|Leichter Regen / Unterhalb DWD-Schwelle         |
-|Wasserstraße_Springorum |2026-12-24 07:00:00 |            NA|          240|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
 
 ### 📈 Aktuelle Plots der betroffenen Stationen
 #### Station: Wasserstraße_Springorum
