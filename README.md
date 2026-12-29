@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 29.12. 16:00 bis 31.12. 15:00)*
+*(Zeitraum: 30.12. 01:00 bis 01.01. 00:00)*
 
-- Temperatur: **7.7°C** (Min: 5.1°C | Max: 9.6°C)
-- Summe: **27.1 mm** | Max: **3.1 mm/h**
-- Max. 6h: **10.8 mm**
+- Temperatur: **8.4°C** (Min: 4.3°C | Max: 9.4°C)
+- Summe: **24 mm** | Max: **2 mm/h**
+- Max. 6h: **9.2 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-29 15:34:04 CET*
+*Stand: 2026-12-30 00:05:49 CET*
 
 ---
 
