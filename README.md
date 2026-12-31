@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 31.12. 06:00 bis 02.01. 05:00)*
+*(Zeitraum: 31.12. 15:00 bis 02.01. 14:00)*
 
-- Temperatur: **6.8°C** (Min: 0.9°C | Max: 7°C)
-- Summe: **26 mm** | Max: **4.1 mm/h**
-- Max. 6h: **8 mm**
+- Temperatur: **6.1°C** (Min: 1°C | Max: 6.1°C)
+- Summe: **25.1 mm** | Max: **3.6 mm/h**
+- Max. 6h: **11.8 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -25,8 +25,19 @@
 ✅ Alle Sensoren senden planmäßig Daten (letzte 24h).
 
 
-## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2026-12-31 05:59:33 CET*
+## 🔔 Aktuelle Ereignisse (Letzte 24-30h)
+*Stand: 2026-12-31 14:57:35 CET*
+
+Es wurden **1** neue potenzielle Ereignisse erkannt.
+
+|station                 |start_time          | peak_level_cm| duration_min|event_type                                      |
+|:-----------------------|:-------------------|-------------:|------------:|:-----------------------------------------------|
+|Wasserstraße_Springorum |2026-12-30 23:00:00 |            NA|          120|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
+
+### 📈 Aktuelle Plots der betroffenen Stationen
+#### Station: Wasserstraße_Springorum
+![Plot Wasserstraße_Springorum](data/output/plots/Wasserstraße_Springorum_merged_export_cleaned.png)
+
 
 ---
 
