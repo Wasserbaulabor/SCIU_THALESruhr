@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 01.01. 16:00 bis 03.01. 15:00)*
+*(Zeitraum: 02.01. 01:00 bis 04.01. 00:00)*
 
-- Temperatur: **2.6°C** (Min: 0.9°C | Max: 5.2°C)
-- Summe: **20 mm** | Max: **3 mm/h**
-- Max. 6h: **11.6 mm**
+- Temperatur: **1°C** (Min: 0.4°C | Max: 5.1°C)
+- Summe: **6 mm** | Max: **1.2 mm/h**
+- Max. 6h: **2.6 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,7 +26,7 @@
 
 
 ## ✅ Keine neuen Ereignisse in den letzten 24h
-*Stand: 2027-01-01 15:31:18 CET*
+*Stand: 2027-01-02 00:18:51 CET*
 
 ---
 
