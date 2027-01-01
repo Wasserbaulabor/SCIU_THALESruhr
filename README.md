@@ -10,11 +10,11 @@
 ### 🔹 Wetterausblick (48h)
 **Leichter bis mäßiger Regen vorhergesagt.**
 
-*(Zeitraum: 01.01. 01:00 bis 03.01. 00:00)*
+*(Zeitraum: 01.01. 07:00 bis 03.01. 06:00)*
 
-- Temperatur: **4.2°C** (Min: 1°C | Max: 5°C)
-- Summe: **24.1 mm** | Max: **1.9 mm/h**
-- Max. 6h: **8.3 mm**
+- Temperatur: **3.9°C** (Min: 1°C | Max: 4.8°C)
+- Summe: **20.2 mm** | Max: **2.5 mm/h**
+- Max. 6h: **9.5 mm**
 
 *Quelle: Open-Meteo (DWD)*
 
@@ -26,13 +26,13 @@
 
 
 ## 🔔 Aktuelle Ereignisse (Letzte 24-30h)
-*Stand: 2027-01-01 00:12:25 CET*
+*Stand: 2027-01-01 06:16:26 CET*
 
 Es wurden **1** neue potenzielle Ereignisse erkannt.
 
 |station                 |start_time          | peak_level_cm| duration_min|event_type                                      |
 |:-----------------------|:-------------------|-------------:|------------:|:-----------------------------------------------|
-|Wasserstraße_Springorum |2026-12-30 23:00:00 |            NA|          120|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
+|Wasserstraße_Springorum |2026-12-31 09:00:00 |            NA|          120|Ereignis erkannt (Nahecho, Pegel nicht messbar) |
 
 ### 📈 Aktuelle Plots der betroffenen Stationen
 #### Station: Wasserstraße_Springorum
